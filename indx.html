@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宇宙咆嘯獸誠毀滅者 - Simon</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Comic Sans MS', 'Arial Black', cursive, sans-serif;
+            background: linear-gradient(45deg, #FF00FF, #00FFFF, #FFFF00, #FF00FF);
+            background-size: 400% 400%;
+            animation: gradientShift 8s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes spin {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @keyframes rainbow {
+            0% { color: red; }
+            20% { color: orange; }
+            40% { color: yellow; }
+            60% { color: green; }
+            80% { color: blue; }
+            100% { color: purple; }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .container {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.3);
+            border: 5px solid lime;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 0 40px rgba(255, 0, 255, 0.8), inset 0 0 20px rgba(0, 255, 255, 0.5);
+            max-width: 800px;
+            margin: 20px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        h1 {
+            font-size: 4em;
+            color: #FF00FF;
+            text-shadow: 
+                3px 3px 0px #00FFFF,
+                6px 6px 0px #FFFF00,
+                9px 9px 0px #FF0000;
+            animation: rainbow 4s linear infinite, bounce 1s ease-in-out infinite;
+            margin-bottom: 20px;
+            transform: skewX(-10deg);
+            letter-spacing: 3px;
+        }
+
+        .subtitle {
+            font-size: 2.5em;
+            color: #00FF00;
+            text-shadow: 2px 2px 0px #FF00FF;
+            animation: spin 10s linear infinite;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .gay-emphasis {
+            font-size: 2em;
+            color: #00FFFF;
+            text-shadow: 2px 2px 0px #FF00FF, 4px 4px 0px #FFFF00;
+            background: linear-gradient(45deg, #FF0000, #FF7F00, #FFFF00, #00FF00, #0000FF, #4B0082, #9400D3);
+            background-size: 300% 300%;
+            animation: gradientShift 8s ease infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-weight: bold;
+            margin: 20px 0;
+            border: 3px dashed #FF00FF;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        .emphasis-box {
+            background: rgba(255, 0, 255, 0.3);
+            border: 3px solid #00FFFF;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            font-size: 1.5em;
+            color: #FFFF00;
+            text-shadow: 2px 2px 0px #FF00FF;
+            animation: bounce 1.5s ease-in-out infinite;
+            font-weight: bold;
+        }
+
+        .intro-text {
+            font-size: 1.3em;
+            color: #FFFF00;
+            text-shadow: 2px 2px 0px #00FFFF;
+            line-height: 1.8;
+            margin: 20px 0;
+            background: rgba(0, 255, 255, 0.2);
+            padding: 15px;
+            border-left: 5px solid #FF00FF;
+        }
+
+        .rotating-text {
+            font-size: 1.8em;
+            color: #00FF00;
+            text-shadow: 2px 2px 0px #FF00FF;
+            animation: spin 5s linear infinite;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .flashing {
+            animation: flashAnimation 0.5s ease-in-out infinite;
+        }
+
+        @keyframes flashAnimation {
+            0%, 50% { opacity: 1; }
+            25%, 75% { opacity: 0.3; }
+        }
+
+        .rainbow-text {
+            animation: rainbow 2s linear infinite;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 1.2em;
+            color: #00FFFF;
+            text-shadow: 2px 2px 0px #FF00FF;
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        .star {
+            display: inline-block;
+            font-size: 2em;
+            margin: 0 5px;
+            animation: spin 3s linear infinite;
+        }
+
+        .cat {
+            display: inline-block;
+            font-size: 3em;
+            margin: 15px 10px;
+            animation: spin 4s linear infinite;
+        }
+
+        .cat-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .cat-flying {
+            display: inline-block;
+            font-size: 2.5em;
+            margin: 10px;
+            animation: spin 3s linear infinite;
+        }
+    </style>
+</head>
+<body>
+    <div class="cat-container">
+        <span class="cat">😺</span>
+        <span class="cat">😸</span>
+        <span class="cat">😹</span>
+        <span class="cat">😻</span>
+        <span class="cat">😼</span>
+    </div>
+
+    <div class="container">
+        <h1>🌌 宇宙咆嘯獸誠毀滅者 🌌</h1>
+        
+        <div class="subtitle">
+            ✨ SIMON ✨
+        </div>
+
+        <div class="gay-emphasis">
+            🌈 SIMON IS GAY 🌈
+        </div>
+
+        <div class="cat-container">
+            <span class="cat-flying">😺</span>
+            <span class="cat-flying">🐱</span>
+            <span class="cat-flying">😸</span>
+        </div>
+
+        <div class="emphasis-box">
+            <span class="star">⭐</span>
+            SIMON IS GAY
+            <span class="star">⭐</span>
+        </div>
+
+        <div class="intro-text">
+            <span class="flashing">👋</span> 你好，我是 Simon！<br>
+            我就是那個傳奇的宇宙咆嘯獸誠毀滅者！
+        </div>
+
+        <div class="emphasis-box">
+            <span class="rainbow-text">✋ 讓我重新強調：SIMON IS GAY ✋</span>
+        </div>
+
+        <div class="intro-text">
+            我為自己的身份感到驕傲。<br>
+            <span class="rotating-text">💎</span> SIMON IS GAY <span class="rotating-text">💎</span>
+        </div>
+
+        <div class="cat-container">
+            <span class="cat-flying">😹</span>
+            <span class="cat-flying">😻</span>
+            <span class="cat-flying">😼</span>
+            <span class="cat-flying">😽</span>
+        </div>
+
+        <div class="emphasis-box">
+            這一點毫無疑問 - SIMON IS GAY！
+        </div>
+
+        <div class="intro-text">
+            我是一個充滿熱情、個性十足的人。<br>
+            我的特點就是真實和驕傲。<br>
+            <span class="flashing" style="font-size: 1.4em;">🔥</span>
+        </div>
+
+        <div class="emphasis-box">
+            <span class="rainbow-text">最後一次強調：</span><br>
+            <span style="font-size: 1.3em;">SIMON IS GAY !!!!</span>
+        </div>
+
+        <div class="cat-container">
+            <span class="cat">😾</span>
+            <span class="cat">🐈</span>
+            <span class="cat">😺</span>
+            <span class="cat">😸</span>
+            <span class="cat">😹</span>
+        </div>
+
+        <footer>
+            <div class="rotating-text">🎉</div>
+            Made with 💜💙🩵 Pride <br>
+            <span class="flashing">※ SIMON IS GAY ※</span>
+        </footer>
+    </div>
+</body>
+</html>
